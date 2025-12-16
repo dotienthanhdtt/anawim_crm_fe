@@ -76,7 +76,7 @@ CLAUDE.md
 .claude
 .plans
 .public
-docs
+/docs
 
 
 # Gemini CLI settings (symlink to .claude/.mcp.json)
